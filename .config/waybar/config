@@ -11,15 +11,15 @@
         "~/.config/waybar/modules.json"
     ],    
     "modules-left": [
-        "hyprland/workspaces",
-    ],
-    "modules-center": [
         "clock"
     ],
+    "modules-center": [
+        "hyprland/workspaces",
+    ],
     "modules-right": [
-        "pulseaudio", 
         "cpu", 
         "memory", 
+        "pulseaudio", 
         "battery", 
         "tray",
         "custom/exit",
